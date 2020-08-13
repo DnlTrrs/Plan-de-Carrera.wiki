@@ -14,4 +14,14 @@
         MATE25 de 7 a 5
 
         ILN252 (LPI) de 7 a 5
+
+### Correccion Plan 06
+
+   Cambios en creditos SCT
+
+        MATE10 de 7 a 5
+
+        MATE25 de 7 a 5
+
+        Ingles de 3 a 2
 ***
