@@ -1,6 +1,12 @@
 # Welcome to the Plan-de-Carrera wiki!
 
 ***
+### Actualización 03/11/2020
+
+   Cambios en creditos SCT
+        MATE10 de 5 a 6
+***
+
 ### Actualización 13/08/2020
 
 ### Correccion Plan 17
@@ -24,4 +30,3 @@
         MATE25 de 7 a 5
 
         Ingles de 3 a 2
-***
