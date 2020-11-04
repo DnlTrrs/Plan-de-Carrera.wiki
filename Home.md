@@ -4,6 +4,7 @@
 ### Actualización 03/11/2020
 
    Cambios en creditos SCT
+
         MATE10 de 5 a 6
 ***
 
