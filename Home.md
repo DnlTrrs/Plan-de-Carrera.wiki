@@ -1,7 +1,7 @@
 # Welcome to the Plan-de-Carrera wiki!
 
 ***
-### Actualización 19/01/202
+### Actualización 19/01/2021
 
    Cambios en creditos SCT
 
