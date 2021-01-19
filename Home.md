@@ -1,6 +1,12 @@
 # Welcome to the Plan-de-Carrera wiki!
 
 ***
+### Actualización 19/01/202
+
+   Cambios en creditos SCT
+
+        Ingles de 2 a 3
+***
 ### Actualización 03/11/2020
 
    Cambios en creditos SCT
