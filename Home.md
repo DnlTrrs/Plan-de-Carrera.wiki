@@ -1,12 +1,17 @@
 # Welcome to the Plan-de-Carrera wiki!
 Resumen de los principales cambios vistos en SIGA
 ***
-### Actualización 22/01/2021
+### Actualización 25/01/2021
 ### Correccion Plan 17
 
    Cambio de sigla
 
-        MATE27 a MAT033
+        MATE27 a MAT033 Metodos Cuantitativos para los Negocios
+        HCW103 a HCW200 Ingles IV
+        ICS214 a ICS213 Direccion de Personas
+        HCW104 a HCW201 Ingles V
+        HCW105 a HCW202 Ingles VI
+        ICS313 a ICS314 Direccion y Liderazgo Organizacional
 ***
 ### Actualización 19/01/2021
 
