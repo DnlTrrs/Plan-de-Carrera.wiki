@@ -2,7 +2,7 @@
 Resumen de los principales cambios vistos en SIGA
 ***
 ### Actualización 25/01/2021
-### Correccion Plan 17
+### Correccion Plan 06
 
    Cambio de sigla
 
