@@ -2,9 +2,9 @@
 Resumen de los principales cambios vistos en SIGA
 ***
 ### Actualización 14/02/2022
-### Correccion Plan 06
+### Corrección Plan 06
 
-   Cambios en creditos SCT
+   Cambios en créditos SCT
 
         ICS315 Entorno Legal de la Empresa de 5 a 7
         ICS113 Dirección y Liderazgo Organizacional de 5 a 6
@@ -24,50 +24,45 @@ Resumen de los principales cambios vistos en SIGA
 ### Agregada Malla Técnico Universitario en Administración de Empresas
 ***
 ### Actualización 25/01/2021
-### Correccion Plan 06
+### Corrección Plan 06
 
    Cambio de sigla
 
-        MATE27 a MAT033 Metodos Cuantitativos para los Negocios
+        MATE27 a MAT033 Métodos Cuantitativos para los Negocios
         HCW103 a HCW200 Ingles IV
-        ICS214 a ICS213 Direccion de Personas
+        ICS214 a ICS213 Dirección de Personas
         HCW104 a HCW201 Ingles V
         HCW105 a HCW202 Ingles VI
-        ICS313 a ICS314 Direccion y Liderazgo Organizacional
+        ICS313 a ICS314 Dirección y Liderazgo Organizacional
 ***
 ### Actualización 19/01/2021
 
-   Cambios en creditos SCT
+   Cambios en créditos SCT
 
         Ingles de 2 a 3
 ***
 ### Actualización 03/11/2020
 
-   Cambios en creditos SCT
+   Cambios en créditos SCT
 
         MATE10 de 5 a 6
 ***
 
 ### Actualización 13/08/2020
 
-### Correccion Plan 17
+### Corrección Plan 17
 
-   Cambios en creditos SCT
+   Cambios en créditos SCT
 
         MATE10 de 7 a 5
-
         FIS100 de 5 a 6
-
         MATE25 de 7 a 5
-
         ILN252 (LPI) de 7 a 5
 
-### Correccion Plan 06
+### Corrección Plan 06
 
-   Cambios en creditos SCT
+   Cambios en créditos SCT
 
         MATE10 de 7 a 5
-
         MATE25 de 7 a 5
-
         Ingles de 3 a 2
