@@ -1,6 +1,25 @@
 # Welcome to the Plan-de-Carrera wiki!
 Resumen de los principales cambios vistos en SIGA
 ***
+### Actualización 14/02/2022
+### Correccion Plan 06
+
+   Cambios en creditos SCT
+
+        ICS315 Entorno Legal de la Empresa de 5 a 7
+        ICS113 Dirección y Liderazgo Organizacional de 5 a 6
+        ICS399 Seminario de Título de 13 a 16
+
+   Cambios en Pre-requisitos
+
+        ICS231 Marketing Estratégico antes ICS143 + ICS162 -> ICS143
+        MAT033 Métodos Cuantitativos para los Negocios antes MATE26 -> MATE25
+        ICS221 Gestión Estratégica I antes ICS244 -> ICS244 + ICS231
+        ICS213 Dirección de Personas antes ICS111 + HAH102 -> ICS112 + HAH102
+        ICS246 Finanzas Corporativas antes ICS245 + ICS294 -> ICS245
+        ICS222 Gestión Estratégica II antes ICS221 + ICS232 + ICS246 -> ICS221
+
+***
 ### Actualización 01/04/2021
 ### Agregada Malla Técnico Universitario en Administración de Empresas
 ***
