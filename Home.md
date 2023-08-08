@@ -1,6 +1,12 @@
 # Welcome to the Plan-de-Carrera wiki!
 Resumen de los principales cambios vistos en SIGA
 ***
+### Actualización 08/08/2023
+### Corrección Plan 06
+   Cambios en créditos SCT
+
+        ICS399 Seminario de Título de 16 a 17
+
 ### Actualización 14/02/2022
 ### Corrección Plan 06
 
